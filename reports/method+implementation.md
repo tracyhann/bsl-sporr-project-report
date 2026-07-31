@@ -39,6 +39,10 @@ The pipeline produces several complementary outputs. First, it creates a **self-
 
 <figure class="processing-report-preview">
 <iframe class="processing-report-pdf" src="../docs/data_processing_log_synthetic.pdf" title="Synthetic processing report PDF viewer" loading="lazy"></iframe>
+<div class="processing-report-mobile-fallback">
+<p>For a better view on phones, open the report in your device's PDF reader.</p>
+<a class="processing-report-mobile-link" href="docs/data_processing_log_synthetic.pdf" target="_blank" rel="noopener">Open processing report PDF</a>
+</div>
 <figcaption><strong>Processing report example.</strong> Synthetic, de-identified output showing documented processing stages, automated checks, manual decisions, warnings, and verification results.</figcaption>
 </figure>
 

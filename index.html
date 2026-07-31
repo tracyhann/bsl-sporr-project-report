@@ -286,6 +286,20 @@
       border: 0;
       background: #fff;
     }
+    .processing-report-mobile-fallback { display: none; }
+    .processing-report-mobile-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 3rem;
+      padding: 0.7rem 1.1rem;
+      border-radius: 0.55rem;
+      color: #fff;
+      background: var(--accent-dark);
+      font-weight: 800;
+      text-decoration: none;
+    }
+    .processing-report-mobile-link:hover { color: #fff; background: var(--warm); }
     .processing-report-preview figcaption {
       padding: 1rem 1.2rem 1.1rem;
       color: var(--muted);
@@ -522,6 +536,17 @@
       .data-hub-caption-link { grid-column: 1; grid-row: 2; justify-self: start; }
       .report-figure { margin-block: 2rem 2.75rem; padding: 0.45rem; }
       .report-figure figcaption { padding-inline: 0.35rem; }
+      .processing-report-pdf { display: none; }
+      .processing-report-mobile-fallback {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.8rem;
+        padding: 1.5rem 1.2rem;
+        text-align: center;
+        background: #fff;
+      }
+      .processing-report-mobile-fallback p { margin: 0; color: var(--muted); }
     }
 
     @media (max-width: 430px) {
@@ -674,6 +699,10 @@
 <p>The pipeline produces several complementary outputs. First, it creates a <strong>self-documenting workbook</strong> for each instrument, with separate sheets containing raw data, labeled raw data, cleaned data, excluded records, timepoint definitions, and variable-level dictionaries. Second, it generates <strong>data maps</strong> that describe each cleaned resource and record its relative location while preserving source-specific access controls. Third, it produces <strong>processing reports</strong> that document the operations performed, outputs generated at each stage, automated checks, manual decisions, warnings, and verification results (<a href="https://drive.google.com/file/d/1Qc9fgfoW3kqpONF-eOyFpR72OHjQQ8gf/view?usp=drive_link">data_processing_log_synthetic_example.pdf</a>). Finally, the pipeline organizes derived datasets and documentation into a <strong>standardized folder structure</strong> suitable for transfer to an access-controlled shared environment such as Google Drive. File-level permissions and sheet-level editing protections can then be configured according to user roles and data sensitivity.</p>
 <figure class="processing-report-preview">
 <iframe class="processing-report-pdf" src="docs/data_processing_log_synthetic.pdf" title="Synthetic processing report PDF viewer" loading="lazy"></iframe>
+<div class="processing-report-mobile-fallback">
+<p>For a better view on phones, open the report in your device's PDF reader.</p>
+<a class="processing-report-mobile-link" href="docs/data_processing_log_synthetic.pdf" target="_blank" rel="noopener">Open processing report PDF</a>
+</div>
 <figcaption><strong>Processing report example.</strong> Synthetic, de-identified output showing documented processing stages, automated checks, manual decisions, warnings, and verification results.</figcaption>
 </figure>
 
